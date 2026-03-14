@@ -34,7 +34,7 @@ const AdegaDoClovis = () => {
       price: 189.90, 
       category: "Combos", 
       desc: "Acompanha 2 águas de coco retangulares e copo 700ml.",
-      img: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=400",
+      img: "https://http2.mlstatic.com/D_NQ_NP_954001-MLB53363016699_012023-O.webp?auto=format&fit=crop&q=80&w=400",
       featured: true 
     },
     { 
@@ -43,7 +43,7 @@ const AdegaDoClovis = () => {
       price: 210.00, 
       category: "Combos", 
       desc: "Acompanha especiarias e gelo de coco.",
-      img: "https://images.unsplash.com/photo-1453824979084-c8fd42932378?q=80&w=1160&auto=format&fit=crop&ixlib=rb-4.1.0&ixid",
+      img: "https://novagrill.com.br/wp-content/uploads/2024/12/700.webp?auto=format&fit=crop&q=80&w=400",
       featured: true
     },
     { 
@@ -52,7 +52,7 @@ const AdegaDoClovis = () => {
       price: 35.00, 
       category: "Combos", 
       desc: "Whisky, Energético e Gelo de Água de Coco Retangular.",
-      img: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=400",
+      img: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNkZJWn11ymIRUSuUkzecUVU-JIudYLzHQwHLjUS8N1-3bFsm2ljpKhZmppU0bvjhigKsgGM66-wni5EQLwlMIVyPc9R5uIaVRsWPGfdCHGpm_flsbUWCUl_JV8j-m4JEUZxFVFAQVIOXITFGtWcXLjqmgxB9uYbq0hz9g47ka1IavNLZTlebXmEH9Xts/s630/cop%C3%A3o%20png%20-%20cop%C3%A3o%20fundo%20transparente%20-%20copao%20png%20sem%20fundo%20-%20copao%20-%20copao%20png%20whisky%20-%20copao%20de%20whisky%20png%20-%20copao%20de%20whisky%20fundo%20transparente%20-%20cop%C3%A3o%20gelo%20de%20coco%20e%20whisky%20-%20cop%C3%A3o%202025%20%20%20(9).png?auto=format&fit=crop&q=80&w=400",
       featured: true
     },
 
