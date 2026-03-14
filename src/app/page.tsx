@@ -21,7 +21,7 @@ import {
 
 const AdegaDoClovis = () => {
   const [activeCategory, setActiveCategory] = useState('Combos');
-  const [cart, setCart] = useState([]);
+  const [cart, setCart] = useState<any>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
 
@@ -120,21 +120,21 @@ const AdegaDoClovis = () => {
     });
   }, [activeCategory, searchTerm]);
 
-  const addToCart = (product) => {
-    const existing = cart.find(item => item.id === product.id);
+  const addToCart = (product:any) => {
+    const existing = cart.find((item:any) => item.id === product.id);
     if (existing) {
-      setCart(cart.map(item => item.id === product.id ? { ...item, qty: item.qty + 1 } : item));
+      setCart(cart.map((item:any) => item.id === product.id ? { ...item, qty: item.qty + 1 } : item));
     } else {
       setCart([...cart, { ...product, qty: 1 }]);
     }
   };
 
-  const removeFromCart = (id) => {
-    setCart(cart.filter(item => item.id !== id));
+  const removeFromCart = (id:any) => {
+    setCart(cart.filter((item:any) => item.id !== id));
   };
 
-  const updateQty = (id, delta) => {
-    setCart(cart.map(item => {
+  const updateQty = (id:any, delta:any) => {
+    setCart(cart.map((item:any) => {
       if (item.id === id) {
         const newQty = Math.max(1, item.qty + delta);
         return { ...item, qty: newQty };
@@ -143,7 +143,7 @@ const AdegaDoClovis = () => {
     }));
   };
 
-  const cartTotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+  const cartTotal = cart.reduce((acc:any, item:any) => acc + (item.price * item.qty), 0);
 
   return (
     <div className="min-h-screen bg-stone-950 text-stone-100 font-sans selection:bg-amber-500/30">
@@ -354,7 +354,7 @@ const AdegaDoClovis = () => {
                   <p className="text-stone-500 font-medium italic">A adega está cheia, seu carrinho nem tanto...</p>
                 </div>
               ) : (
-                cart.map((item) => (
+                cart.map((item:any) => (
                   <div key={item.id} className="flex gap-4 items-center">
                     <img src={item.img} className="w-16 h-16 rounded-2xl object-cover border border-stone-800" />
                     <div className="flex-1">
